@@ -1,0 +1,72 @@
+{
+  "commission": {
+    "commission_date": "2026-11-12",
+    "commission_form_no": "SJ-QD-A-12-002",
+    "client": "示例建设集团有限公司",
+    "commission_no": "DEMO-GJ-2026-001",
+    "sample_no": "YPDEMO-GJ-2026-001",
+    "sample_name": "钢筋混凝土用钢 热轧带肋钢筋",
+    "sample_quantity": "3组（7根/组）",
+    "sample_state": "完好，无结疤、无锈蚀、无起泡、无有害表面缺陷",
+    "grade": "HRB400E",
+    "manufacturer": "示例钢铁有限公司",
+    "test_category": "委托检测",
+    "project_name": "示例工程项目",
+    "supervisor_unit": "示例监理有限公司",
+    "supervisor": "示例监理人",
+    "test_standard": "GB 1499.2-2024、GB/T28900-2022",
+    "lab_address": "示例地址",
+    "phone": "0000-0000000",
+    "client_contact": "示例委托人",
+    "contact_info": "/",
+    "project_part": "主体结构",
+    "receiver": "示例受理人",
+    "office_address": "示例办公地址",
+    "postal_code": "000000",
+    "record_form_no": "SJ-QD-B-12-002",
+    "environment": "24.0℃",
+    "test_location": "力学室",
+    "report_form_no": "SJ-QD-C-12-002"
+  },
+  "records": [
+    {
+      "diameter": 8,
+      "sample_seq": "01",
+      "equipment": ["SJ-107", "SJ-108", "SJ-268"],
+      "equipment_note": "使用前正常，使用后正常。",
+      "specimens": [
+        {"FeL": 21.46, "Fm": 28.65, "Ag0": 100, "Ag1": 110.2, "bend_result": "无裂纹", "conclusion": "合格"},
+        {"FeL": 22.32, "Fm": 27.85, "Ag0": 100, "Ag1": 112.32, "bend_result": "无裂纹", "conclusion": "合格"}
+      ],
+      "lengths": [502, 505, 502, 501, 501],
+      "total_weight": 971.6,
+      "weight_conclusion": "合格"
+    },
+    {
+      "diameter": 12,
+      "sample_seq": "02",
+      "equipment": ["SJ-107", "SJ-108", "SJ-268"],
+      "equipment_note": "使用前正常，使用后正常。",
+      "specimens": [
+        {"FeL": 52.18, "Fm": 64.75, "Ag0": 100, "Ag1": 110.32, "bend_result": "无裂纹", "conclusion": "合格"},
+        {"FeL": 51.75, "Fm": 66.34, "Ag0": 100, "Ag1": 111.65, "bend_result": "无裂纹", "conclusion": "合格"}
+      ],
+      "lengths": [503, 501, 502, 503, 502],
+      "total_weight": 2139,
+      "weight_conclusion": "合格"
+    },
+    {
+      "diameter": 20,
+      "sample_seq": "03",
+      "equipment": ["SJ-106", "SJ-108", "SJ-268"],
+      "equipment_note": "使用前正常，使用后正常。",
+      "specimens": [
+        {"FeL": 144.04, "Fm": 187.65, "Ag0": 100, "Ag1": 113.21, "bend_result": "无裂纹", "conclusion": "合格"},
+        {"FeL": 145.62, "Fm": 189.04, "Ag0": 100, "Ag1": 112.84, "bend_result": "无裂纹", "conclusion": "合格"}
+      ],
+      "lengths": [505, 503, 501, 506, 503],
+      "total_weight": 6103.1,
+      "weight_conclusion": "合格"
+    }
+  ]
+}
